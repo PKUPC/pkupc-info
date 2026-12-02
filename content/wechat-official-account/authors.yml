@@ -51,6 +51,7 @@ fivero:
   image_url: https://q1.qlogo.cn/g?b=qq&nk=893620971&s=100
 
 col:
+  url: /wechat-official-account/tags/col
   name: COL
   title: 谜协成员
   image_url: https://q1.qlogo.cn/g?b=qq&nk=2318286836&s=100
@@ -156,3 +157,7 @@ cals:
 kelpus:
   url: /wechat-official-account/tags/kelpus
   name: Kelpus
+
+kongshi:
+  url: /wechat-official-account/tags/kongshi
+  name: 空诗
